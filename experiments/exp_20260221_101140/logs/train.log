@@ -1,0 +1,12 @@
+2026-02-21 10:11:40,386 | INFO | Experiment started
+2026-02-21 10:11:40,386 | INFO | Experiment ID: exp_20260221_101140
+2026-02-21 10:11:40,386 | INFO | Full config:
+{'experiment': {'name': 'ecg_wgan'}, 'data': {'physionet_path': 'Rawdata/Physionet', 'seq_len': 1248, 'sampling_rate': 360, 'lowcut': 0.5, 'highcut': 40.0, 'lead_index': 0}, 'model': {'latent_dim': 100}, 'training': {'batch_size': 64, 'epochs': 50, 'lr': 0.0001, 'n_critic': 5, 'gp_lambda': 10.0}, 'monitoring': {'early_stopping_patience': 15}}
+2026-02-21 10:11:40,386 | INFO | Loading PhysioNet data...
+2026-02-21 10:11:44,275 | INFO | Loaded ECG shape: (24960, 1248, 1)
+2026-02-21 10:11:44,280 | INFO | Total batches per epoch: 390
+2026-02-21 10:11:44,297 | INFO | Sample batch shape: torch.Size([64, 1, 1248])
+2026-02-21 10:11:44,307 | INFO | Models initialized successfully.
+2026-02-21 10:11:44,327 | INFO | Generator output shape: torch.Size([4, 1, 1248])
+2026-02-21 10:11:44,329 | INFO | Critic output shape: torch.Size([4, 1])
+2026-02-21 10:11:44,868 | INFO | Starting WGAN-GP training...
