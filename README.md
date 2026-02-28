@@ -1,4 +1,4 @@
-## 🫀 Synthetic ECG Signal Generation using WGAN-GP
+## Project 4: Synthetic ECG Signal Generation using WGAN-GP
 A complete end-to-end system that leverages Wasserstein GAN with Gradient Penalty (WGAN-GP) to generate realistic 1‑D ECG heart‑beat signals from PhysioNet data. The synthetic waveforms can help mitigate data scarcity, class imbalance, and privacy concerns in cardiac signal analysis.
 
 This repository contains everything required to load/preprocess ECG records, train a WGAN‑GP, produce synthetic signals, evaluate generative quality, and deploy the model via CLI, web UI & REST API.
